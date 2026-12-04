@@ -54,12 +54,12 @@
     "@meddleware/access-gate-client": "^0.0.14"
   },
   "peerDependencies": {
-    "@mysten/seal": "^1.5.4",
+    "@mysten/seal": "^2.0.1",
     "@mysten/sui": "^2.39.1"
   },
   "devDependencies": {
     "@meddleware/sealed-storage-sui": "0.0.13",
-    "@mysten/seal": "^1.5.4",
+    "@mysten/seal": "^2.0.1",
     "@mysten/sui": "^2.39.1",
     "@types/node": "~26.6.11",
     "eslint": "^10.15.0",
