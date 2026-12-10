@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/sealed-storage-client",
-  "version": "0.0.28",
+  "version": "0.0.29",
   "description": "Modular Seal encryption client for Sui: a pluggable policy registry (nft-gate, time-lock, …) plus a SealController that orchestrates threshold encrypt/decrypt and SessionKey lifecycle. The on-chain half is the sealed_storage Move package.",
   "homepage": "https://docs.meddleware.co.uk/blockchain/sui/sealed-storage/",
   "type": "module",
@@ -51,16 +51,16 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@meddleware/access-gate-client": "^0.0.14"
+    "@meddleware/access-gate-client": "^0.0.16"
   },
   "peerDependencies": {
-    "@mysten/seal": "^1.5.4",
-    "@mysten/sui": "^2.39.1"
+    "@mysten/seal": "^2.0.4",
+    "@mysten/sui": "^3.1.1"
   },
   "devDependencies": {
     "@meddleware/sealed-storage-sui": "0.0.13",
-    "@mysten/seal": "^1.5.4",
-    "@mysten/sui": "^2.39.1",
+    "@mysten/seal": "^2.0.4",
+    "@mysten/sui": "^3.1.1",
     "@types/node": "~26.6.11",
     "eslint": "^10.15.0",
     "jiti": "^2.7.0",

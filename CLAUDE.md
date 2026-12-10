@@ -65,7 +65,7 @@ one Move module 1:1.
 | `src/registry.ts` | `PolicyRegistry` — register/get/has/list; `list()` drives the UI picker. |
 | `src/default-registry.ts` | `createDefaultRegistry(accessGateOriginalId?)` preloaded with nft-gate + time-lock. |
 | `src/controller.ts` | `SealController` — threshold encrypt/decrypt + SessionKey cache; `describeCiphertext` / `sealedUnderServers` read a ciphertext's header (servers, threshold, package) for re-sealing. |
-| `src/providers/nft-gate.ts` | Access-gate NFT ownership policy; `suggest()` lists the wallet's gates (access-gate-client `fetchOwnedGates`). |
+| `src/providers/nft-gate.ts` | Access-gate pass ownership policy; `suggest()` lists the wallet's gates (access-gate-client `fetchOwnedGates`). |
 | `src/providers/timelock.ts` | Clock-based time-lock policy (`0x6`). |
 | `src/sealed-content.ts` | Discovery pointers: publish builders, `listSealedContent` (full node / indexer), BCS event parser. |
 | `src/deployments.ts` | GENERATED `sealed_storage` ids per network (subpath `./deployments`). |
@@ -124,7 +124,7 @@ Every file has a header and every declaration a TSDoc comment (private declarati
 
 - The audit: [`docs/audit/sealed-storage-client-audit.md`](docs/audit/sealed-storage-client-audit.md).
 - How to propose a change: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-- Consumers: `sealed-storage-ui` and `dashboard-ui` (`^0.0.27`), `docs-site`, `dev-site` and `landing-site` (`^0.0.26`); release them after this package. The Move package: `sealed-storage-sui`;
+- Consumers: `sealed-storage-ui`, `dashboard-ui`, `docs-site`, `dev-site` and `landing-site` (ranges are in their own `package.json`); release them after this package. The Move package: `sealed-storage-sui`;
   the chain reads and the indexer reader: `access-gate-client`.
 
 ## Deferred documentation — NOT for the `docs.` website (planned here per Part 0.4)

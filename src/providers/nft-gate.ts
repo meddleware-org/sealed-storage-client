@@ -51,7 +51,7 @@ function requireGateId(gateId: string): Uint8Array {
 function descriptor(): PolicyDescriptor {
   return {
     type: 'nft-gate',
-    label: 'Access-gate NFT',
+    label: 'Access-gate pass',
     help: 'Only holders of a valid pass for the chosen access gate can decrypt.',
     encryptFields: [
       {
@@ -64,7 +64,7 @@ function descriptor(): PolicyDescriptor {
     ],
     decryptFields: [
       { name: 'gateId', label: 'Access gate ID', kind: 'objectId', required: true },
-      { name: 'nftId', label: 'Your pass NFT', kind: 'objectId', required: true },
+      { name: 'nftId', label: 'Your pass ID', kind: 'objectId', required: true },
       { name: 'soulbound', label: 'Soulbound pass', kind: 'boolean', required: false },
     ],
   }

@@ -5,6 +5,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+## [0.0.29] - 2026-12-10
+
+### Security
+
+- `package-lock.json`: minimatch 11.0.12 (the low advisory GHSA-3924-r96c-gp9w covered 11.0.6 to 11.0.9); `npm audit` reports 0 vulnerabilities.
+
+### Changed
+
+- The access-gate policy's form labels read `Access-gate pass` and `Your pass ID` (they read `Access-gate NFT` and `Your pass NFT`; copy standard: a pass is a pass, not an NFT; FU-0171).
+
 ## [0.0.28] - 2026-11-26
 
 - Depend on `@meddleware/access-gate-client` ^0.0.14 (the typed pruned-history error it re-exports) and `@meddleware/sealed-storage-sui` 0.0.12 (the generated deployments are unchanged; only the header comment names the new version); peer ranges `@mysten/seal` ^1.5.4 and `@mysten/sui` ^2.39.1; development tools at their latest in-range versions.
