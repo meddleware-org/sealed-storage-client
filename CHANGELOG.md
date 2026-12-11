@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+## [0.0.30] - 2026-12-10
+
+- The recorded testnet deployment follows the republished packages (`@meddleware/sealed-storage-sui` 0.0.15, package `0x6fb041ed…4c67`, linking `access_gate` `0xde8318d6…2b93`; `@meddleware/access-gate-client` 0.0.17; FU-0244).
+
 ## [0.0.29] - 2026-12-10
 
 ### Security
